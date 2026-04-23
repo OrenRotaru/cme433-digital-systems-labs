@@ -1,0 +1,12 @@
+rtl/adder.v
+rtl/CLA_adder_16bit.v
+rtl/CLA_adder_32bit.v
+rtl/CLA_adder_4bit.v
+rtl/CLA_unit_4.v
+rtl/CLA_unit_8.v
+rtl/full_adder.v
+rtl/ripple_carry_adder.v
+rtl/top_CLA.v
+rtl/top_ripple.v
+verification/adder_tb.sv
+verification/top_tb.sv

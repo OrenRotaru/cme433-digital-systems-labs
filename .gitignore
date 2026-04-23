@@ -1,0 +1,34 @@
+# macOS / editor files
+.DS_Store
+.vscode/
+
+# Course handouts, reports, and archived submissions
+*.pdf
+*.zip
+
+# Common generated files
+*.core
+*.bak
+*.xrf
+*.mti
+*.sft
+*.vo
+*.wlf
+*.vcd
+*.qws
+
+# Build and tool output
+build/
+**/build/
+db/
+**/db/
+incremental_db/
+**/incremental_db/
+output_files/
+**/output_files/
+greybox_tmp/
+**/greybox_tmp/
+
+# Local course tool folders
+CME341 Assembler/
+**/CME341 Assembler/

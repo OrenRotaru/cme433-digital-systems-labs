@@ -1,0 +1,17 @@
+CME341 Assembler/
+db/
+**/db/
+incremental_db/
+**/incremental_db/
+output_files/
+**/output_files/
+*.bak
+*.xrf
+*.mti
+*.sft
+*.vo
+*.wlf
+*.qws
+**/*.vcd
+**/*.mpf
+
